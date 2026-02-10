@@ -1,0 +1,34 @@
+.bar{
+    height: 100px;
+    display: flex;
+    flex: 1fr;
+    background-color: rgb(37, 37, 37);
+    border-bottom-style: solid;
+    margin-bottom: 15px;
+}
+.left-side{
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+.entavo{
+    height: 50px;
+    margin-left: 20px;
+}
+.right-side{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+.bar-button{
+    height: 60px;
+    width: 130px;
+    background-color: rgb(118, 202, 118);
+    color: white;
+    border: 1px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.bar-button:hover{
+    cursor: pointer;
+}

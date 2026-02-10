@@ -1,0 +1,103 @@
+.header{
+    color: rgb(29, 94, 214);
+    text-align: center;
+    font-size: 80px;
+    font-weight: bold;
+    font-family: 'Segoe UI';
+}
+.acc-container{
+    background: white;
+    height: 600px;
+    width: 430px;
+    justify-self: center;
+    border-radius: 7px;
+    padding-top: 1px;
+}
+.text{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial;
+    line-height: 25px;
+}
+.line2{
+    font-size: 15px;
+    color: rgb(90, 89, 89);
+    font-family: Arial;
+}
+.margin{
+    background-color: rgb(247, 244, 244);
+    height: 2px;
+    width: 450px;
+}
+.name,
+.name2{
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgb(211, 208, 208);
+    margin-top: 15px;
+}
+.name{
+    margin-left: 15px;
+}
+.name2{
+    margin-left: 10px;
+}
+.text2{
+    margin-left: 16px;
+    font-family: Arial;
+    font-size: 13px;
+    margin-bottom: -10px;
+}
+.text3{
+    margin-left: 16px;
+    font-family: Arial;
+    font-size: 13px;
+}
+.checkbox{
+    position: relative;
+    display: grid;
+}
+.box{
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgb(211, 208, 208);
+    width: 92px;
+    margin-left: 15px;
+}
+.check{ 
+    position: absolute;
+    margin-top: 12px;
+    margin-left: 105px; 
+}
+.row3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.mail{
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgb(211, 208, 208);
+    margin-top: 15px;
+    margin-left: 15px;
+    width: 380px ;
+}
+.long-text{
+    font-size: 12px;
+    margin-left: 16px;
+    font-family: arial;
+}
+.sign-in{
+    color: white;
+    background-color: rgb(85, 194, 85);
+    height: 30px;
+    width: 190px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 120px;
+}
+.bottom-text{
+    margin-left: 120px;
+    color: blue;
+    font-size: 20px;
+}
